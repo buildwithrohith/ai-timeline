@@ -1,0 +1,3017 @@
+{
+  "source": "Epoch AI (CC-BY 4.0) \u2014 https://epoch.ai/data",
+  "generated_by": "scripts/extract-epoch.py",
+  "counts": {
+    "capability_compute_frontier": 25,
+    "capability_historic": 73,
+    "capability_most_cited": 40,
+    "benchmark_eci_frontier": 28,
+    "compute_hardware_frontier": 14,
+    "compute_cluster_frontier": 16,
+    "institution_foundings": 5,
+    "institution_mega_rounds": 25
+  },
+  "count_after_dedup": 198,
+  "by_year": {
+    "2006": 3,
+    "2007": 3,
+    "2008": 4,
+    "2009": 8,
+    "2010": 7,
+    "2011": 7,
+    "2012": 3,
+    "2013": 3,
+    "2014": 6,
+    "2015": 5,
+    "2016": 6,
+    "2017": 11,
+    "2018": 5,
+    "2019": 9,
+    "2020": 9,
+    "2021": 13,
+    "2022": 18,
+    "2023": 31,
+    "2024": 17,
+    "2025": 22,
+    "2026": 8
+  },
+  "candidates": [
+    {
+      "date": "2006-06-17",
+      "year": 2006,
+      "lane": "capability",
+      "title": "SVM-CNN",
+      "org": "New York University (NYU)",
+      "metric": "7.5e14 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Large-scale-Learning-with-SVM-and-Convolutional-for-Huang-LeCun/cf03fdf52dd6e4249cbbdbd0bffbbbe5ca389feb",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record",
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2006-07-18",
+      "year": 2006,
+      "lane": "capability",
+      "title": "Deep Belief Nets",
+      "org": "University of Toronto,National University of Singapore",
+      "metric": "16,071 citations",
+      "jump": null,
+      "link": "https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2006-07-18",
+      "year": 2006,
+      "lane": "capability",
+      "title": "Dimensionality Reduction",
+      "org": "University of Toronto",
+      "metric": "15,697 citations",
+      "jump": null,
+      "link": "https://www.cs.toronto.edu/~hinton/science.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2007-06-01",
+      "year": 2007,
+      "lane": "capability",
+      "title": "\u03bb-WASP",
+      "org": "UT Austin",
+      "metric": "383 citations",
+      "jump": null,
+      "link": "https://www.aclweb.org/anthology/P07-1121/",
+      "source": "epoch:notable_ai_models",
+      "notes": "This paper presents the first empirical results to our knowledge on learning synchronous grammars that generate logical forms. Using statistical machine translation techniques, a semantic parser based on a synchronous context-free grammar augmented with \u03bboperators is learned given a set of training",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2007-06-22",
+      "year": 2007,
+      "lane": "capability",
+      "title": "SB-LM",
+      "org": "Google",
+      "metric": "1.4e18 training compute",
+      "jump": 1945.0,
+      "link": "https://www.semanticscholar.org/paper/Large-Language-Models-in-Machine-Translation-Brants-Popat/ba786c46373892554b98df42df7af6f5da343c9d",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2007-10-28",
+      "year": 2007,
+      "lane": "capability",
+      "title": "Enhanced Neighborhood-Based Filtering",
+      "org": "AT&T",
+      "metric": "687 citations",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/abstract/document/4470228",
+      "source": "epoch:notable_ai_models",
+      "notes": "Recommender systems based on collaborative filtering predict user preferences for products or services by learning past user-item relationships. A predominant approach to collaborative filtering is neighborhood based (\"k-nearest neighbors\"), where a user-item preference rating is interpolated from r",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2008-07-05",
+      "year": 2008,
+      "lane": "capability",
+      "title": "Denoising Autoencoders",
+      "org": "University of Montreal / Universit\u00e9 de Montr\u00e9al",
+      "metric": "7,894 citations",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/10.1145/1390156.1390294",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2008-07-05",
+      "year": 2008,
+      "lane": "capability",
+      "title": "Deep Multitask NLP Network",
+      "org": "NEC Laboratories",
+      "metric": "7,095 citations",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/10.1145/1390156.1390177",
+      "source": "epoch:notable_ai_models",
+      "notes": "We describe a single convolutional neural network architecture that, given a sentence, outputs a host of language processing predictions: part-of-speech tags, chunks, named entity tags, semantic roles, semantically similar words and the likelihood that the sentence makes sense (grammatically and sem",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2008-11-25",
+      "year": 2008,
+      "lane": "capability",
+      "title": "BigChaos 2008",
+      "org": "AT&T",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www.asc.ohio-state.edu/statistics/statgen/joul_aut2009/BigChaos.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "Winners of the 2008 Netflix Price",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2008-12-09",
+      "year": 2008,
+      "lane": "capability",
+      "title": "GNN",
+      "org": "University of Siena",
+      "metric": "1.6e09 training compute",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/4700287",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2009-01-01",
+      "year": 2009,
+      "lane": "capability",
+      "title": "BP-DBN",
+      "org": "University of Toronto",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www.cs.utoronto.ca/~gdahl/papers/dbnPhoneRec.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"On the standard TIMIT corpus, DBNs consistently outperform other techniques and the best DBN achieves a phone error rate (PER) of 23.0% on the TIMIT core test set.\"",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2009-04-08",
+      "year": 2009,
+      "lane": "capability",
+      "title": "RBM Image Classifier",
+      "org": "University of Toronto",
+      "metric": "39,635 citations",
+      "jump": null,
+      "link": "https://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "Groups at MIT and NYU have collected a dataset of millions of tiny colour images from the web. It is, in principle, an excellent dataset for unsupervised training of deep generative models, but previous researchers who have tried this have found it di cult to learn a good set of lters from the imag",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2009-06-15",
+      "year": 2009,
+      "lane": "capability",
+      "title": "GPU DBNs",
+      "org": "Stanford University",
+      "metric": "1.0e15 training compute",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/abs/10.1145/1553374.1553486?utm_campaign=The+Batch&utm_source=hs_email&utm_medium=email&_hsenc=p2ANqtz-95Z7-X4Dl-RJK6gYKvjyDIrYaGhBeqWoc0ldqyPEKni0Ip6UE7452hr-ygY52z00LBpYgM",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2009-08-01",
+      "year": 2009,
+      "lane": "capability",
+      "title": "BellKor 2009",
+      "org": "AT&T",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www2.seas.gwu.edu/~simhaweb/champalg/cf/papers/KorenBellKor2009.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "Introduced new algorithms; won Netflix Grand Prize",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2009-08-07",
+      "year": 2009,
+      "lane": "capability",
+      "title": "MatrixFac for Recommenders",
+      "org": "Yahoo Research,AT&T",
+      "metric": "9,234 citations",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/5197422",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2009-11-22",
+      "year": 2009,
+      "lane": "capability",
+      "title": "LCNP NORB",
+      "org": "",
+      "metric": "2.5e15 training compute",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/5357786",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2009-11-22",
+      "year": 2009,
+      "lane": "capability",
+      "title": "LCNP MNIST",
+      "org": "",
+      "metric": "4.2e15 training compute",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/5357786",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2009-11-22",
+      "year": 2009,
+      "lane": "capability",
+      "title": "LCNP LabelMe",
+      "org": "University of Bonn",
+      "metric": "3.3e15 training compute",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/5357786",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2010-05-13",
+      "year": 2010,
+      "lane": "capability",
+      "title": "Feedforward NN",
+      "org": "University of Montreal / Universit\u00e9 de Montr\u00e9al",
+      "metric": "18,606 citations",
+      "jump": null,
+      "link": "https://proceedings.mlr.press/v9/glorot10a.html",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2010-06-13",
+      "year": 2010,
+      "lane": "capability",
+      "title": "iCCCP",
+      "org": "Massachusetts Institute of Technology (MIT)",
+      "metric": "1.1e15 training compute",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/5540096",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"We perform object detection using our learnt models and obtain performance comparable with state-of-the-art methods when evaluated on challenging public PASCAL datasets. \"",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2010-06-15",
+      "year": 2010,
+      "lane": "capability",
+      "title": "ReLU (NORB)",
+      "org": "University of Toronto",
+      "metric": "18,270 citations",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/10.5555/3104322.3104425",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2010-09-15",
+      "year": 2010,
+      "lane": "capability",
+      "title": "Pooling CNN (NORB)",
+      "org": "University of Bonn",
+      "metric": "1.5e15 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Evaluation-of-Pooling-Operations-in-Convolutional-Scherer-M%C3%BCller/5d21006fa32ff69f6b0a646f26ce0db84f2f4d33",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"we achieve state-of-the-art error rates of 4.57% on the NORB normalized-uniform dataset and 5.6% on the NORB jittered-cluttered dataset.\"",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2010-09-15",
+      "year": 2010,
+      "lane": "capability",
+      "title": "Pooling CNN (Caltech 101)",
+      "org": "University of Bonn",
+      "metric": "1.2e15 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Evaluation-of-Pooling-Operations-in-Convolutional-Scherer-M%C3%BCller/5d21006fa32ff69f6b0a646f26ce0db84f2f4d33",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"we achieve state-of-the-art error rates of 4.57% on the NORB normalized-uniform dataset and 5.6% on the NORB jittered-cluttered dataset.\"",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2010-09-26",
+      "year": 2010,
+      "lane": "capability",
+      "title": "YouTube Video Recommendation System",
+      "org": "Google",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/10.1145/1864708.1864770",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2010-11-15",
+      "year": 2010,
+      "lane": "compute",
+      "title": "Anonymized Chinese System",
+      "org": "",
+      "metric": "4 H100-equivalents, 8 MW",
+      "jump": null,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2011-04-13",
+      "year": 2011,
+      "lane": "capability",
+      "title": "Deep rectifier networks",
+      "org": "University of Montreal / Universit\u00e9 de Montr\u00e9al",
+      "metric": "8,616 citations",
+      "jump": null,
+      "link": "https://proceedings.mlr.press/v15/glorot11a.html",
+      "source": "epoch:notable_ai_models",
+      "notes": "While logistic sigmoid neurons are more biologically plausible than hyperbolic tangent neurons, the latter work better for training multi-layer neural networks. This paper shows that rectifying neurons are an even better model of biological neurons and yield equal or better performance than hyperbol",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2011-04-29",
+      "year": 2011,
+      "lane": "capability",
+      "title": "Deep Autoencoders",
+      "org": "University of Toronto",
+      "metric": "3.7e16 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Using-very-deep-autoencoders-for-content-based-Krizhevsky-Hinton/88080d28536f36588740737f3b7a1f6c1a409654",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2011-07-16",
+      "year": 2011,
+      "lane": "capability",
+      "title": "High Performance CNN (NORB)",
+      "org": "IDSIA,SUPSI",
+      "metric": "2.6e16 training compute",
+      "jump": null,
+      "link": "https://people.idsia.ch/~juergen/ijcai2011.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2011-09-18",
+      "year": 2011,
+      "lane": "capability",
+      "title": "CNN Committee (NIST)",
+      "org": "IDSIA",
+      "metric": "2.6e16 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Convolutional-Neural-Network-Committees-for-Ciresan-Meier/260a7615bbffec052d67dffde5bcf9b4687b50ee",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2011-09-18",
+      "year": 2011,
+      "lane": "capability",
+      "title": "CNN Committee (MNIST)",
+      "org": "IDSIA",
+      "metric": "5.2e16 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Convolutional-Neural-Network-Committees-for-Ciresan-Meier/260a7615bbffec052d67dffde5bcf9b4687b50ee",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2011-10-03",
+      "year": 2011,
+      "lane": "capability",
+      "title": "CNN committee (traffic sign)",
+      "org": "IDSIA",
+      "metric": "9.9e14 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/A-committee-of-neural-networks-for-traffic-sign-Ciresan-Meier/dd7f8b53e6802787179a961e766760cbbe2d5011",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"We describe the approach that won the preliminary phase of the German traffic sign recognition benchmark with a better-than-human recognition rate of 98.98%.We obtain an even better recognition rate of 99.15% by further training the nets. \"",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2011-10-03",
+      "year": 2011,
+      "lane": "capability",
+      "title": "Adaptive Subgrad",
+      "org": "Technion - Israel Institute of Technology,Google,University of California (UC) Berkeley",
+      "metric": "11,018 citations",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/10.5555/1953048.2021068",
+      "source": "epoch:notable_ai_models",
+      "notes": "We present a new family of subgradient methods that dynamically incorporate knowledge of the geometry of the data observed in earlier iterations to perform more informative gradient-based learning. Metaphorically, the adaptation allows us to find needles in haystacks in the form of very predictive b",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2012-09-30",
+      "year": 2012,
+      "lane": "capability",
+      "title": "AlexNet",
+      "org": "University of Toronto",
+      "metric": "4.7e17 training compute",
+      "jump": null,
+      "link": "https://proceedings.neurips.cc/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance",
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2012-12-02",
+      "year": 2012,
+      "lane": "capability",
+      "title": "Bayesian automated hyperparameter tuning",
+      "org": "University of Toronto,University of Sherbrooke,Harvard University",
+      "metric": "9,316 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1206.2944",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2012-12-03",
+      "year": 2012,
+      "lane": "capability",
+      "title": "DNN EM segmentation",
+      "org": "IDSIA,SUPSI",
+      "metric": "4.8e17 training compute",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Deep-Neural-Networks-Segment-Neuronal-Membranes-in-Ciresan-Giusti/09193e19b59fc8f05bee9d6efbfb1607ca5b6501",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2013-01-16",
+      "year": 2013,
+      "lane": "capability",
+      "title": "DistBelief NNLM",
+      "org": "Google",
+      "metric": "2.6e18 training compute",
+      "jump": 1.8,
+      "link": "https://arxiv.org/abs/1301.3781",
+      "source": "epoch:frontier_ai_models",
+      "notes": "they seem to use their own evaluation protocol, I don't see any standard benchmarks",
+      "tags": [
+        "compute-record",
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2013-08-01",
+      "year": 2013,
+      "lane": "capability",
+      "title": "Hierarchical Scene Labeling (Stanford Background)",
+      "org": "New York University (NYU)",
+      "metric": "2.4e17 training compute",
+      "jump": null,
+      "link": "https://ieeexplore.ieee.org/document/6338939",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2013-10-16",
+      "year": 2013,
+      "lane": "capability",
+      "title": "Word2Vec (small)",
+      "org": "Google",
+      "metric": "35,201 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1310.4546",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2014-06-18",
+      "year": 2014,
+      "lane": "capability",
+      "title": "SPPNet",
+      "org": "Microsoft,Xi\u2019an Jiaotong University,University of Science and Technology of China (USTC)",
+      "metric": "3.4e18 training compute",
+      "jump": 1.3,
+      "link": "https://arxiv.org/abs/1406.4729",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2014-09-04",
+      "year": 2014,
+      "lane": "capability",
+      "title": "VGG16",
+      "org": "University of Oxford",
+      "metric": "1.2e19 training compute",
+      "jump": 3.6,
+      "link": "https://arxiv.org/abs/1409.1556",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2014-09-04",
+      "year": 2014,
+      "lane": "capability",
+      "title": "VGG19",
+      "org": "University of Oxford",
+      "metric": "111,439 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1409.1556",
+      "source": "epoch:notable_ai_models",
+      "notes": "In this work we investigate the effect of the convolutional network depth on its accuracy in the large-scale image recognition setting. Our main contribution is a thorough evaluation of networks of increasing depth using an architecture with very small (3x3) convolution filters, which shows that a s",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2014-09-10",
+      "year": 2014,
+      "lane": "capability",
+      "title": "Seq2Seq LSTM",
+      "org": "Google",
+      "metric": "5.6e19 training compute",
+      "jump": 4.6,
+      "link": "https://arxiv.org/abs/1409.3215",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2014-12-03",
+      "year": 2014,
+      "lane": "capability",
+      "title": "SNM-skip",
+      "org": "Google",
+      "metric": "3.0e20 training compute",
+      "jump": 5.3,
+      "link": "https://arxiv.org/abs/1412.1454",
+      "source": "epoch:frontier_ai_models",
+      "notes": "'When using skip-gram features the models are able to match the state-of-the-art recurrent neural network (RNN) LMs; combining the two modeling techniques yields the best known result on the benchmark. ' - from abstract",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2014-12-22",
+      "year": 2014,
+      "lane": "capability",
+      "title": "ADAM (CIFAR-10)",
+      "org": "University of Amsterdam,OpenAI,University of Toronto",
+      "metric": "166,267 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1412.6980",
+      "source": "epoch:notable_ai_models",
+      "notes": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescal",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2015-10-01",
+      "year": 2015,
+      "lane": "capability",
+      "title": "AlphaGo Fan",
+      "org": "DeepMind",
+      "metric": "3.8e20 training compute",
+      "jump": 1.3,
+      "link": "https://www.nature.com/articles/nature16961",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2015-12-01",
+      "year": 2015,
+      "lane": "capability",
+      "title": "Netflix Recommender System",
+      "org": "Netflix",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://dl.acm.org/doi/pdf/10.1145/2843948",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2015-12-01",
+      "year": 2015,
+      "lane": "institution",
+      "title": "OpenAI founded",
+      "org": "OpenAI",
+      "metric": "Foundation",
+      "jump": null,
+      "link": "",
+      "source": "epoch:ai_companies",
+      "notes": "",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "date": "2015-12-10",
+      "year": 2015,
+      "lane": "capability",
+      "title": "ResNet-152 (ImageNet)",
+      "org": "Microsoft",
+      "metric": "228,517 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1512.03385",
+      "source": "epoch:notable_ai_models",
+      "notes": "Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of l",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2015-12-10",
+      "year": 2015,
+      "lane": "capability",
+      "title": "ResNet-110 (CIFAR-10)",
+      "org": "Microsoft",
+      "metric": "228,517 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1512.03385",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2016-01-27",
+      "year": 2016,
+      "lane": "capability",
+      "title": "AlphaGo Lee",
+      "org": "DeepMind",
+      "metric": "1.9e21 training compute",
+      "jump": 5.0,
+      "link": "https://www.nature.com/articles/nature16961",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2016-08-25",
+      "year": 2016,
+      "lane": "capability",
+      "title": "DenseNet-264",
+      "org": "Tsinghua University,Facebook AI Research,Cornell University",
+      "metric": "43,094 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1608.06993",
+      "source": "epoch:notable_ai_models",
+      "notes": "Recent work has shown that convolutional networks can be substantially deeper, more accurate, and efficient to train if they contain shorter connections between layers close to the input and those close to the output. In this paper, we embrace this observation and introduce the Dense Convolutional N",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2016-09-15",
+      "year": 2016,
+      "lane": "capability",
+      "title": "Youtube recommendation model",
+      "org": "Google",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://research.google/pubs/pub45530/",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2016-09-26",
+      "year": 2016,
+      "lane": "capability",
+      "title": "GNMT",
+      "org": "Google",
+      "metric": "6.6e21 training compute",
+      "jump": 3.5,
+      "link": "https://arxiv.org/abs/1609.08144",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2016-11-01",
+      "year": 2016,
+      "lane": "compute",
+      "title": "CSCS Piz Daint Phase 1",
+      "org": "ETH Domain",
+      "metric": "29 H100-equivalents, 2 MW",
+      "jump": 1.5,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2016-11-21",
+      "year": 2016,
+      "lane": "capability",
+      "title": "Image-to-image cGAN",
+      "org": "University of California (UC) Berkeley",
+      "metric": "22,297 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1611.07004",
+      "source": "epoch:notable_ai_models",
+      "notes": "We investigate conditional adversarial networks as a general-purpose solution to image-to-image translation problems. These networks not only learn the mapping from input image to output image, but also learn a loss function to train this mapping. This makes it possible to apply the same generic app",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2017-01-23",
+      "year": 2017,
+      "lane": "capability",
+      "title": "MoE-Multi",
+      "org": "Jagiellonian University,Google Brain",
+      "metric": "9.4e19 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1701.06538",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"On large language modeling and machine translation benchmarks, these models achieve significantly better results than state-of-the-art at lower computational cost\"",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2017-05-01",
+      "year": 2017,
+      "lane": "compute",
+      "title": "Google TPU v2",
+      "org": "Google",
+      "metric": "4.6e13 FLOP/s (FP16)",
+      "jump": null,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "Some sources claim 45 TFLOP/s, but Jouppi et. al., authored by Google's TPU lead, disclose 46 TFLOP/s peak",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2017-05-17",
+      "year": 2017,
+      "lane": "compute",
+      "title": "Google TensorFlow Research Cloud",
+      "org": "Google",
+      "metric": "95 H100-equivalents, 3 MW",
+      "jump": 3.3,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "1 cloud TPU = 4 TPU chips, according to the Forbes doccument and the FLOP counts we know for TPU v2",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2017-06-12",
+      "year": 2017,
+      "lane": "capability",
+      "title": "Transformer",
+      "org": "Google Research,Google Brain",
+      "metric": "7.4e18 training compute",
+      "jump": null,
+      "link": "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "The original transformer",
+      "tags": [
+        "historical-significance",
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2017-06-21",
+      "year": 2017,
+      "lane": "compute",
+      "title": "NVIDIA Tesla V100 SXM2 16 GB",
+      "org": "NVIDIA",
+      "metric": "1.2e14 FLOP/s (FP16)",
+      "jump": 2.7,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2017-08-11",
+      "year": 2017,
+      "lane": "capability",
+      "title": "OpenAI TI7 DOTA 1v1",
+      "org": "OpenAI",
+      "metric": "6.0e20 training compute",
+      "jump": null,
+      "link": "https://openai.com/research/dota-2",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2017-09-05",
+      "year": 2017,
+      "lane": "capability",
+      "title": "SENet (ImageNet)",
+      "org": "Chinese Academy of Sciences,University of Oxford",
+      "metric": "33,922 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1709.01507",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2017-10-01",
+      "year": 2017,
+      "lane": "compute",
+      "title": "Meta 2017 V100 Cluster",
+      "org": "Meta AI",
+      "metric": "1,389 H100-equivalents, 15 MW",
+      "jump": 14.6,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "Unsure if this cluster has since been decommissioned, since it's relatively old Our only information on the date is sources saying it was \"Built in 2017\". The V100 wasn't released until June 2017, so I assume this cluster was built in the second half of 2017. October 1st is the middle of the second",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2017-11-21",
+      "year": 2017,
+      "lane": "capability",
+      "title": "TriNet",
+      "org": "Visual Computing Institute,RWTH Aachen University",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1703.07737",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2017-12-01",
+      "year": 2017,
+      "lane": "capability",
+      "title": "DL scaling LM",
+      "org": "Baidu",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www.semanticscholar.org/paper/Deep-Learning-Scaling-is-Predictable%2C-Empirically-Hestness-Narang/a1c922be467d1c0c64b963e65dae41778b81b2a0",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2017-12-05",
+      "year": 2017,
+      "lane": "capability",
+      "title": "AlphaZero",
+      "org": "DeepMind",
+      "metric": "1.1e20 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1712.01815",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2018-01-30",
+      "year": 2018,
+      "lane": "capability",
+      "title": "T-DMCA",
+      "org": "Google Brain",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1801.10198",
+      "source": "epoch:notable_ai_models",
+      "notes": "the first decoder-only transformer model",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2018-04-08",
+      "year": 2018,
+      "lane": "capability",
+      "title": "YOLOv3",
+      "org": "University of Washington",
+      "metric": "25,147 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1804.02767",
+      "source": "epoch:notable_ai_models",
+      "notes": "We present some updates to YOLO! We made a bunch of little design changes to make it better. We also trained this new network that's pretty swell. It's a little bigger than last time but more accurate. It's still fast though, don't worry. At 320x320 YOLOv3 runs in 22 ms at 28.2 mAP, as accurate as S",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2018-05-02",
+      "year": 2018,
+      "lane": "capability",
+      "title": "ResNeXt-101 32x48d",
+      "org": "Facebook",
+      "metric": "8.7e21 training compute",
+      "jump": 1.3,
+      "link": "https://arxiv.org/abs/1805.00932",
+      "source": "epoch:frontier_ai_models",
+      "notes": "\"We show improvements on several image classification and object detection tasks, and report the highest ImageNet-1k single-crop, top-1 accuracy to date: 85.4%",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2018-10-11",
+      "year": 2018,
+      "lane": "capability",
+      "title": "BERT-Large",
+      "org": "Google",
+      "metric": "114,811 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1810.04805",
+      "source": "epoch:notable_ai_models",
+      "notes": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both l",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2018-12-12",
+      "year": 2018,
+      "lane": "capability",
+      "title": "StyleGAN",
+      "org": "NVIDIA",
+      "metric": "3.9e16 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1812.04948",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2019-02-01",
+      "year": 2019,
+      "lane": "capability",
+      "title": "Hanabi 4 player",
+      "org": "DeepMind,University of Oxford,Carnegie Mellon University (CMU),Google Brain",
+      "metric": "4.3e18 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1902.00506",
+      "source": "epoch:notable_ai_models",
+      "notes": "Adapted some SOTA RL algorithms to a new task that posed research challenges",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2019-02-14",
+      "year": 2019,
+      "lane": "capability",
+      "title": "GPT-2 (1.5B)",
+      "org": "OpenAI",
+      "metric": "26,463 citations",
+      "jump": null,
+      "link": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "Natural language processing tasks, such as question answering, machine translation, reading comprehension, and summarization, are typically approached with supervised learning on taskspecific datasets. We demonstrate that language models begin to learn these tasks without any explicit supervision wh",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2019-07-01",
+      "year": 2019,
+      "lane": "capability",
+      "title": "RoBERTa Large",
+      "org": "Facebook,University of Washington",
+      "metric": "29,641 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/1907.11692",
+      "source": "epoch:notable_ai_models",
+      "notes": "Language model pretraining has led to significant performance gains but careful comparison between different approaches is challenging. Training is computationally expensive, often done on private datasets of different sizes, and, as we will show, hyperparameter choices have significant impact on th",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2019-07-22",
+      "year": 2019,
+      "lane": "institution",
+      "title": "OpenAI \u2014 Primary",
+      "org": "OpenAI",
+      "metric": "$1.0B raised",
+      "jump": null,
+      "link": "https://news.microsoft.com/source/2019/07/22/openai-forms-exclusive-computing-partnership-with-microsoft-to-build-new-azure-ai-supercomputing-technologies/",
+      "source": "epoch:ai_companies_funding_rounds",
+      "notes": "\"Multiyear partnership founded on shared values of trustworthiness and empowerment, and an investment of $1 billion from Microsoft, will focus on building a platform that OpenAI will use to create new AI technologies and deliver on the promise of artificial general intelligence.\" Likely a mix of ca",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2019-09-17",
+      "year": 2019,
+      "lane": "capability",
+      "title": "Megatron-BERT",
+      "org": "NVIDIA",
+      "metric": "2.2e22 training compute",
+      "jump": 2.5,
+      "link": "https://arxiv.org/abs/1909.08053",
+      "source": "epoch:frontier_ai_models",
+      "notes": "\"Our BERT model achieves SOTA results on the RACE dataset\"",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2019-10-23",
+      "year": 2019,
+      "lane": "capability",
+      "title": "T5-11B",
+      "org": "Google",
+      "metric": "3.3e22 training compute",
+      "jump": 1.5,
+      "link": "https://arxiv.org/abs/1910.10683",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2019-10-30",
+      "year": 2019,
+      "lane": "capability",
+      "title": "AlphaStar",
+      "org": "DeepMind",
+      "metric": "1.1e23 training compute",
+      "jump": 3.3,
+      "link": "https://www.deepmind.com/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2019-11-26",
+      "year": 2019,
+      "lane": "compute",
+      "title": "NVIDIA Tesla V100S PCIe 32 GB",
+      "org": "NVIDIA",
+      "metric": "1.3e14 FLOP/s (FP16)",
+      "jump": 1.0,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2019-12-03",
+      "year": 2019,
+      "lane": "capability",
+      "title": "StyleGAN2",
+      "org": "NVIDIA,Aalto University",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/pdf/1912.04958",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2020-01-01",
+      "year": 2020,
+      "lane": "compute",
+      "title": "Google TPU v4i",
+      "org": "Google",
+      "metric": "1.4e14 FLOP/s (FP16)",
+      "jump": 1.1,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2020-01-28",
+      "year": 2020,
+      "lane": "capability",
+      "title": "Meena",
+      "org": "Google Brain",
+      "metric": "1.1e23 training compute",
+      "jump": 1.0,
+      "link": "https://arxiv.org/abs/2001.09977",
+      "source": "epoch:frontier_ai_models",
+      "notes": "\"We also propose a human evaluation metric called Sensibleness and Specificity Average (SSA)... the full version of Meena (with a filtering mechanism and tuned decoding) scores 79% SSA, 23% higher in absolute SSA than the existing chatbots we evaluated\"",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2020-02-14",
+      "year": 2020,
+      "lane": "capability",
+      "title": "FFN SwiGLU",
+      "org": "Google",
+      "metric": "3.4e19 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2002.05202",
+      "source": "epoch:notable_ai_models",
+      "notes": "the paper introduced SwiGLU",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2020-03-01",
+      "year": 2020,
+      "lane": "compute",
+      "title": "NVIDIA A100",
+      "org": "NVIDIA",
+      "metric": "3.1e14 FLOP/s (FP16)",
+      "jump": 2.3,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2020-05-28",
+      "year": 2020,
+      "lane": "capability",
+      "title": "GPT-3 175B (davinci)",
+      "org": "OpenAI",
+      "metric": "3.1e23 training compute",
+      "jump": 2.8,
+      "link": "https://arxiv.org/abs/2005.14165",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2020-10-22",
+      "year": 2020,
+      "lane": "capability",
+      "title": "ViT-Huge/14",
+      "org": "Google Brain,Google Research",
+      "metric": "62,651 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2010.11929",
+      "source": "epoch:notable_ai_models",
+      "notes": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional net",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2020-10-22",
+      "year": 2020,
+      "lane": "capability",
+      "title": "ViT-Base/32",
+      "org": "Google Brain",
+      "metric": "62,651 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2010.11929",
+      "source": "epoch:notable_ai_models",
+      "notes": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional net",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2020-11-30",
+      "year": 2020,
+      "lane": "capability",
+      "title": "AlphaFold 2",
+      "org": "DeepMind",
+      "metric": "3.0e21 training compute",
+      "jump": null,
+      "link": "https://www.nature.com/articles/s41586-021-03819-2",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known\" [Abstract] >17790 citations \"In the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15, demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2020-11-30",
+      "year": 2020,
+      "lane": "compute",
+      "title": "NVIDIA Selene Phase 2",
+      "org": "NVIDIA",
+      "metric": "1,412 H100-equivalents, 5 MW",
+      "jump": 1.0,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2021-01-05",
+      "year": 2021,
+      "lane": "capability",
+      "title": "DALL-E",
+      "org": "OpenAI",
+      "metric": "4.7e22 training compute",
+      "jump": null,
+      "link": "https://openai.com/blog/dall-e/ https://arxiv.org/abs/2102.12092",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2021-01-05",
+      "year": 2021,
+      "lane": "capability",
+      "title": "CLIP (ViT L/14@336px)",
+      "org": "OpenAI",
+      "metric": "48,743 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2103.00020 https://huggingface.co/openai/clip-vit-large-patch14-336",
+      "source": "epoch:notable_ai_models",
+      "notes": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2021-01-05",
+      "year": 2021,
+      "lane": "capability",
+      "title": "CLIP (ResNet-50)",
+      "org": "OpenAI",
+      "metric": "48,743 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2103.00020",
+      "source": "epoch:notable_ai_models",
+      "notes": "State-of-the-art computer vision systems are trained to predict a fixed set of predetermined object categories. This restricted form of supervision limits their generality and usability since additional labeled data is needed to specify any other visual concept. Learning directly from raw text about",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2021-01-26",
+      "year": 2021,
+      "lane": "institution",
+      "title": "Anthropic founded",
+      "org": "Anthropic",
+      "metric": "Foundation",
+      "jump": null,
+      "link": "",
+      "source": "epoch:ai_companies",
+      "notes": "",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "date": "2021-05-31",
+      "year": 2021,
+      "lane": "capability",
+      "title": "Wu Dao 2.0",
+      "org": "Beijing Academy of Artificial Intelligence / BAAI",
+      "metric": "1.5e24 training compute",
+      "jump": 4.9,
+      "link": "https://www.engadget.com/chinas-gigantic-multi-modal-ai-is-no-one-trick-pony-211414388.html",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2021-06-21",
+      "year": 2021,
+      "lane": "capability",
+      "title": "StyleGAN3-T",
+      "org": "NVIDIA,Aalto University",
+      "metric": "1.7e21 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2106.12423",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2021-06-21",
+      "year": 2021,
+      "lane": "capability",
+      "title": "StyleGAN3-R",
+      "org": "NVIDIA,Aalto University",
+      "metric": "2.4e21 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/pdf/2106.12423",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2021-08-11",
+      "year": 2021,
+      "lane": "capability",
+      "title": "Zidong Taichu",
+      "org": "Chinese Academy of Sciences,Wuhan AI Computing Center",
+      "metric": "8.0e20 training compute",
+      "jump": null,
+      "link": "https://gitee.com/zidongtaichu/multi-modal-models",
+      "source": "epoch:notable_ai_models",
+      "notes": "The world\u2019s first image, language, and audio trimodal pre-trained model.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2021-08-21",
+      "year": 2021,
+      "lane": "compute",
+      "title": "Tesla D1 Dojo",
+      "org": "Tesla",
+      "metric": "3.6e14 FLOP/s (FP16)",
+      "jump": 1.2,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2021-09-03",
+      "year": 2021,
+      "lane": "capability",
+      "title": "FLAN 137B",
+      "org": "Google Research",
+      "metric": "2.0e24 training compute",
+      "jump": 1.3,
+      "link": "https://arxiv.org/abs/2109.01652",
+      "source": "epoch:frontier_ai_models",
+      "notes": "Abstract: \"FLAN substantially improves the performance of its unmodified counterpart and surpasses zero-shot 175B GPT-3 on 20 of 25 datasets that we evaluate.\" \"FLAN even outperforms few-shot GPT-3 by a large margin on ANLI, RTE, BoolQ, AI2-ARC, OpenbookQA, and StoryCloze\" SOTA is reported among unsupervised models",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2021-11-08",
+      "year": 2021,
+      "lane": "compute",
+      "title": "AMD Radeon Instinct MI250X",
+      "org": "AMD",
+      "metric": "3.8e14 FLOP/s (FP16)",
+      "jump": 1.1,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2021-11-17",
+      "year": 2021,
+      "lane": "capability",
+      "title": "AliceMind-MMU",
+      "org": "Alibaba",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2111.08896",
+      "source": "epoch:notable_ai_models",
+      "notes": "Was the top of the VQA Challenge Leaderboard for the standard test, scoring 81.26, surpassing both human and previous record-holder.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2021-11-22",
+      "year": 2021,
+      "lane": "capability",
+      "title": "Florence",
+      "org": "Microsoft",
+      "metric": "4.8e22 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2111.11432v1",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"Florence achieves new state-of-the-art results in majority of 44 representative benchmarks, e.g., ImageNet-1K zero-shot classification with top-1 accuracy of 83.74 and the top-5 accuracy of 97.18, 62.4 mAP on COCO fine tuning, 80.36 on VQA, and 87.8 on Kinetics-600.\" \"image retrieval zero-shot (90.9/76.7 R@1 on Flickr30K image-to-text / text-to-image, 64.7/47.2 R@1 on MSCOCO image-to-text / text",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-01-27",
+      "year": 2022,
+      "lane": "capability",
+      "title": "InstructGPT 175B",
+      "org": "OpenAI",
+      "metric": "3.2e23 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/pdf/2203.02155",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance",
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2022-01-27",
+      "year": 2022,
+      "lane": "capability",
+      "title": "InstructGPT 6B",
+      "org": "OpenAI",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2203.02155",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-01-27",
+      "year": 2022,
+      "lane": "capability",
+      "title": "InstructGPT 1.3B",
+      "org": "OpenAI",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2203.02155",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-02-09",
+      "year": 2022,
+      "lane": "capability",
+      "title": "GPT-NeoX-20B",
+      "org": "EleutherAI",
+      "metric": "9.3e22 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2204.06745",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-02-10",
+      "year": 2022,
+      "lane": "capability",
+      "title": "LaMDA",
+      "org": "Google",
+      "metric": "3.6e23 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2201.08239",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-02-15",
+      "year": 2022,
+      "lane": "capability",
+      "title": "Midjourney V1",
+      "org": "Midjourney",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "",
+      "source": "epoch:notable_ai_models",
+      "notes": "Significant historical usage and controversy as one of the first generative AI art models. For example: https://www.nytimes.com/2022/09/02/technology/ai-artificial-intelligence-artists.html",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-03-07",
+      "year": 2022,
+      "lane": "capability",
+      "title": "MegaSyn",
+      "org": "Collaborations Pharmaceuticals",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9544280/",
+      "source": "epoch:notable_ai_models",
+      "notes": "Notable example of an AI model having a potential dual use for bio/chemical weapons: \"To narrow the universe of molecules we chose to drive the generative model towards compounds like the nerve agent VX, one of the most toxic chemical warfare agents developed during the 20th century\u2014a few salt-sized grains of VX, (6\u201310 mg)5, is sufficient to kill a person. Nerve agents such as Novichoks have also",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-03-15",
+      "year": 2022,
+      "lane": "capability",
+      "title": "GPT-3.5 (davinci-002)",
+      "org": "OpenAI",
+      "metric": "2.6e24 training compute",
+      "jump": 1.3,
+      "link": "https://platform.openai.com/docs/models/gpt-3-5",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record",
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-03-29",
+      "year": 2022,
+      "lane": "capability",
+      "title": "Chinchilla",
+      "org": "DeepMind",
+      "metric": "5.8e23 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2203.15556",
+      "source": "epoch:notable_ai_models",
+      "notes": "Proposes new scaling law, with good empirical results",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-04-13",
+      "year": 2022,
+      "lane": "capability",
+      "title": "Stable Diffusion (LDM-KL-8-G)",
+      "org": "Runway,Ludwig Maximilian University of Munich,Heidelberg University",
+      "metric": "24,523 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2112.10752",
+      "source": "epoch:notable_ai_models",
+      "notes": "By decomposing the image formation process into a sequential application of denoising autoencoders, diffusion models (DMs) achieve state-of-the-art synthesis results on image data and beyond. Additionally, their formulation allows for a guiding mechanism to control the image generation process witho",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2022-04-30",
+      "year": 2022,
+      "lane": "compute",
+      "title": "Microsoft GPT-4 cluster",
+      "org": "Microsoft,OpenAI",
+      "metric": "7,882 H100-equivalents, 21 MW",
+      "jump": 2.6,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "Training finished August 2022. Training lasted ~3 months, meaning that it was operational late May at the latest",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2022-05-10",
+      "year": 2022,
+      "lane": "compute",
+      "title": "Intel Habana Gaudi2",
+      "org": "Intel",
+      "metric": "4.5e14 FLOP/s (FP16)",
+      "jump": 1.2,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2022-05-27",
+      "year": 2022,
+      "lane": "capability",
+      "title": "GPT-2 Medium (FlashAttention)",
+      "org": "Stanford University,University at Buffalo",
+      "metric": "8.9e20 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2205.14135",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-05-29",
+      "year": 2022,
+      "lane": "capability",
+      "title": "CogVideo",
+      "org": "Tsinghua University,Beijing Academy of Artificial Intelligence / BAAI",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2205.15868",
+      "source": "epoch:notable_ai_models",
+      "notes": "The world's largest and first opensource large-scale pre-trained text-to-video model.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-06-29",
+      "year": 2022,
+      "lane": "capability",
+      "title": "Minerva (540B)",
+      "org": "Google",
+      "metric": "2.7e24 training compute",
+      "jump": 1.1,
+      "link": "https://arxiv.org/abs/2206.14858",
+      "source": "epoch:frontier_ai_models",
+      "notes": "\"We achieve state-of-the-art performance on MATH Hendrycks et al. (2021), GSM8k Cobbe et al. (2021), and a STEM subset of the MMLU Hendrycks et al. (2020) dataset\"",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2022-07-11",
+      "year": 2022,
+      "lane": "capability",
+      "title": "BLOOM-176B",
+      "org": "Hugging Face,BigScience",
+      "metric": "3.7e23 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2211.05100",
+      "source": "epoch:notable_ai_models",
+      "notes": "Was the largest open-source model at the time. 1000+ researchers, many from important orgs such as Microsoft and NVIDIA. https://huggingface.co/bigscience/bloom",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-07-22",
+      "year": 2022,
+      "lane": "capability",
+      "title": "OmegaPLM",
+      "org": "Massachusetts Institute of Technology (MIT),Westlake University",
+      "metric": "1.0e22 training compute",
+      "jump": null,
+      "link": "https://www.biorxiv.org/content/10.1101/2022.07.21.500999v1",
+      "source": "epoch:notable_ai_models",
+      "notes": "\"Here, we introduce OmegaFold, the first computational method to successfully predict high-resolution protein structure from a single primary sequence alone. Using a new combination of a protein language model that allows us to make predictions from single sequences and a geometry-inspired transformer model trained on protein structures, OmegaFold outperforms RoseTTAFold and achieves similar predi",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2022-08-22",
+      "year": 2022,
+      "lane": "compute",
+      "title": "Biren BR100",
+      "org": "Biren",
+      "metric": "1.0e15 FLOP/s (FP16)",
+      "jump": 2.3,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2023-02-24",
+      "year": 2023,
+      "lane": "capability",
+      "title": "LLaMA-65B",
+      "org": "Meta AI",
+      "metric": "5.5e23 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2302.13971",
+      "source": "epoch:notable_ai_models",
+      "notes": "Widely-used foundation model that has been adapted for others such as Alpaca.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-02-24",
+      "year": 2023,
+      "lane": "benchmark",
+      "title": "LLaMA-7B",
+      "org": "Meta AI",
+      "metric": "ECI 96.3",
+      "jump": null,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "Meta's smallest model in the original Llama series.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2023-02-24",
+      "year": 2023,
+      "lane": "benchmark",
+      "title": "LLaMA-13B",
+      "org": "Meta AI",
+      "metric": "ECI 100.2",
+      "jump": 1.041,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "Meta's 13 billion-parameter model in the original Llama series.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2023-02-24",
+      "year": 2023,
+      "lane": "benchmark",
+      "title": "LLaMA-33B",
+      "org": "Meta AI",
+      "metric": "ECI 107.1",
+      "jump": 1.069,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "Meta's 33 billion-parameter model in the original Llama series",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2023-02-24",
+      "year": 2023,
+      "lane": "benchmark",
+      "title": "LLaMA-65B",
+      "org": "Meta AI",
+      "metric": "ECI 109.9",
+      "jump": 1.026,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "Meta's largest model in the original Llama series.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2023-03-09",
+      "year": 2023,
+      "lane": "institution",
+      "title": "xAI founded",
+      "org": "xAI",
+      "metric": "Foundation",
+      "jump": null,
+      "link": "",
+      "source": "epoch:ai_companies",
+      "notes": "",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "date": "2023-03-14",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Claude",
+      "org": "Anthropic",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www.anthropic.com/index/introducing-claude",
+      "source": "epoch:notable_ai_models",
+      "notes": "no standard benchmarks are cited",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-03-14",
+      "year": 2023,
+      "lane": "benchmark",
+      "title": "GPT-4 (Mar 2023)",
+      "org": "OpenAI",
+      "metric": "ECI 125.9",
+      "jump": 1.146,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The March 2023 version of GPT-4, OpenAI's 2023 multimodal flagship model.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2023-03-15",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GPT-4 (Mar 2023)",
+      "org": "OpenAI",
+      "metric": "2.1e25 training compute",
+      "jump": 7.7,
+      "link": "https://arxiv.org/abs/2303.08774",
+      "source": "epoch:frontier_ai_models",
+      "notes": "See the paper, p.1: \"On a suite of traditional NLP benchmarks, GPT-4 outperforms both previous large language models and most state-of-the-art systems (which often have benchmark-specific training or hand-engineering).\" \"On the MMLU benchmark [35, 36], an English-language suite of multiple-choice questions covering 57 subjects, GPT-4 not only outperforms existing models by a considerable margin i",
+      "tags": [
+        "compute-record",
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2023-03-15",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Falcon-40B",
+      "org": "Technology Innovation Institute",
+      "metric": "2.4e23 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2311.16867; https://www.tii.ae/news/abu-dhabi-based-technology-innovation-institute-introduces-falcon-llm-foundational-large",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-04-05",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Segment Anything Model",
+      "org": "Meta AI",
+      "metric": "7.8e21 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2304.02643",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-04-28",
+      "year": 2023,
+      "lane": "institution",
+      "title": "Mistral AI founded",
+      "org": "Mistral AI",
+      "metric": "Foundation",
+      "jump": null,
+      "link": "",
+      "source": "epoch:ai_companies",
+      "notes": "",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "date": "2023-05-29",
+      "year": 2023,
+      "lane": "capability",
+      "title": "DPO on Pythia-2.8B",
+      "org": "Stanford University,CZ Biohub Network",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2305.18290",
+      "source": "epoch:notable_ai_models",
+      "notes": "the paper introduced DPO",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-06-13",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GPT-3.5 Turbo",
+      "org": "OpenAI",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://platform.openai.com/docs/models/gpt-3.5-turbo",
+      "source": "epoch:notable_ai_models",
+      "notes": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/ was the default free model in ChatGPT, so likely one of the most popular models in existence",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-06-13",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GPT-4 (Jun 2023)",
+      "org": "OpenAI",
+      "metric": "24,490 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2303.08774",
+      "source": "epoch:notable_ai_models",
+      "notes": "We report the development of GPT-4, a large-scale, multimodal model which can accept image and text inputs and produce text outputs. While less capable than humans in many real-world scenarios, GPT-4 exhibits human-level performance on various professional and academic benchmarks, including passing",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2023-07-11",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Claude 2",
+      "org": "Anthropic",
+      "metric": "3.9e24 training compute",
+      "jump": null,
+      "link": "https://www.anthropic.com/index/claude-2, https://www-files.anthropic.com/production/images/Model-Card-Claude-2.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-07-17",
+      "year": 2023,
+      "lane": "institution",
+      "title": "DeepSeek founded",
+      "org": "DeepSeek",
+      "metric": "Foundation",
+      "jump": null,
+      "link": "",
+      "source": "epoch:ai_companies",
+      "notes": "",
+      "tags": [
+        "founding"
+      ]
+    },
+    {
+      "date": "2023-07-18",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Llama 2-70B",
+      "org": "Meta AI",
+      "metric": "8.1e23 training compute",
+      "jump": null,
+      "link": "https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/ https://arxiv.org/abs/2307.09288",
+      "source": "epoch:notable_ai_models",
+      "notes": "Model has been open-sourced and frequently downloaded. The paper claims that Llama 2 is the current best open-source chat model as of its release date.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-07-18",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Llama 2-7B",
+      "org": "Meta AI",
+      "metric": "8.4e22 training compute",
+      "jump": null,
+      "link": "https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/",
+      "source": "epoch:notable_ai_models",
+      "notes": "Model has been open-sourced and frequently downloaded. The paper claims that Llama 2 is the current best open-source chat model as of its release date.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-07-18",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GPT3-2.7B (FlashAttention-2)",
+      "org": "Stanford University,Princeton University",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://arxiv.org/pdf/2307.08691",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-08-28",
+      "year": 2023,
+      "lane": "compute",
+      "title": "Tesla 10k H100 Cluster",
+      "org": "Tesla",
+      "metric": "10,000 H100-equivalents, 15 MW",
+      "jump": 1.3,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "There are claims of the cluster costing $300 million, however, that was not an official anouncement and might just be a BOTEC \"30k per H100 times 10,000",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2023-09-28",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GPT-3.5 Turbo Instruct",
+      "org": "OpenAI",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://platform.openai.com/docs/models/gpt-3.5-turbo",
+      "source": "epoch:notable_ai_models",
+      "notes": "https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/ was the default free model in ChatGPT, so likely one of the most popular models in existence",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-10-25",
+      "year": 2023,
+      "lane": "institution",
+      "title": "Anthropic \u2014 Primary",
+      "org": "Anthropic",
+      "metric": "$2.0B raised",
+      "jump": null,
+      "link": "https://www.cnbc.com/2023/10/27/google-commits-to-invest-2-billion-in-openai-competitor-anthropic.html",
+      "source": "epoch:ai_companies_funding_rounds",
+      "notes": "Google investment. \"The commitment involves a $500 million upfront investment and an additional $1.5 billion to be invested over time, an Anthropic spokesperson told CNBC.\" New York Times reported in 2025 that Google owns a 14% stake in Anthropic. This may have accumulated over multiple rounds, and",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2023-11-08",
+      "year": 2023,
+      "lane": "capability",
+      "title": "RoFormer",
+      "org": "Zhuiyi Technology",
+      "metric": "2.2e18 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2104.09864",
+      "source": "epoch:notable_ai_models",
+      "notes": "the paper introduced RoPE",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-11-08",
+      "year": 2023,
+      "lane": "compute",
+      "title": "NVIDIA CoreWeave Eos-DFW Phase 1",
+      "org": "NVIDIA,CoreWeave",
+      "metric": "10,752 H100-equivalents, 16 MW",
+      "jump": 1.1,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "There's also a 4.6k cluster with the same name",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2023-11-15",
+      "year": 2023,
+      "lane": "compute",
+      "title": "Microsoft Azure Eagle",
+      "org": "Microsoft",
+      "metric": "14,400 H100-equivalents, 21 MW",
+      "jump": 1.3,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "Said to be part of a larger system",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2023-11-29",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GNoME for crystal discovery",
+      "org": "Google DeepMind",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://www.nature.com/articles/s41586-023-06735-9",
+      "source": "epoch:notable_ai_models",
+      "notes": "Economic impacts from development of commercially and socially valuable protein designs and materials",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-12-06",
+      "year": 2023,
+      "lane": "capability",
+      "title": "Gemini 1.0 Ultra",
+      "org": "Google DeepMind",
+      "metric": "5.0e25 training compute",
+      "jump": 2.4,
+      "link": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "source": "epoch:frontier_ai_models",
+      "notes": "\"Evaluation on a broad range of benchmarks shows that our most-capable Gemini Ultra model advances the state of the art in 30 of 32 of these benchmarks \u2014 notably being the first model to achieve human-expert performance on the well-studied exam benchmark MMLU, and improving the state of the art in every one of the 20 multimodal benchmarks we examined.\" Table 2",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2023-12-06",
+      "year": 2023,
+      "lane": "compute",
+      "title": "AMD Instinct MI300X",
+      "org": "AMD",
+      "metric": "1.3e15 FLOP/s (FP16)",
+      "jump": 1.3,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2023-12-14",
+      "year": 2023,
+      "lane": "capability",
+      "title": "FunSearch",
+      "org": "Google DeepMind",
+      "metric": "3.9e23 training compute",
+      "jump": null,
+      "link": "https://www.nature.com/articles/s41586-023-06924-6 https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/",
+      "source": "epoch:notable_ai_models",
+      "notes": "Improved SOTA for the cap set problem. Can plausibly claim the first instance of a LLM system making a genuine and novel scientific contribution.",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2023-12-23",
+      "year": 2023,
+      "lane": "capability",
+      "title": "GQA-8-XXL",
+      "org": "Google Research",
+      "metric": "3.5e22 training compute",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2305.13245",
+      "source": "epoch:notable_ai_models",
+      "notes": "the paper introduced grouped-query attention",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2024-02-29",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "Claude 3 Opus",
+      "org": "Anthropic",
+      "metric": "ECI 126.9",
+      "jump": 1.008,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The largest model in Anthropic's Claude 3 model series.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2024-03-12",
+      "year": 2024,
+      "lane": "compute",
+      "title": "Meta GenAI 2024b",
+      "org": "Meta AI",
+      "metric": "24,576 H100-equivalents, 35 MW",
+      "jump": 1.7,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "At least one of these was used to train Llama 3",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2024-04-09",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "GPT-4 Turbo (Apr 2024)",
+      "org": "OpenAI",
+      "metric": "ECI 127.6",
+      "jump": 1.005,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The April 2024 version of GPT-4 Turbo, OpenAI's then-flagship language model.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2024-05-13",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "GPT-4o (May 2024)",
+      "org": "OpenAI",
+      "metric": "ECI 128.8",
+      "jump": 1.01,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The first version of GPT-4o, OpenAI's last multimodal model in the GPT-4 series, which powered ChatGPT from mid-2024 to -2025.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2024-05-27",
+      "year": 2024,
+      "lane": "institution",
+      "title": "xAI \u2014 Primary",
+      "org": "xAI",
+      "metric": "$6.0B raised at $24B",
+      "jump": null,
+      "link": "https://x.ai/news/series-b",
+      "source": "epoch:ai_companies_funding_rounds",
+      "notes": "\"xAI is pleased to announce... Our Series B funding round of $6 billion with participation from key investors including Valor Equity Partners, Vy Capital, Andreessen Horowitz, Sequoia Capital, Fidelity Management & Research Company, Prince Alwaleed Bin Talal and Kingdom Holding, amongst others.\" p",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2024-06-13",
+      "year": 2024,
+      "lane": "capability",
+      "title": "OpenVLA",
+      "org": "Stanford University,University of California (UC) Berkeley,Toyota Research Institute,Google DeepMind,Massachusetts Institute of Technology (MIT),Physical Intelligence",
+      "metric": "2,123 citations",
+      "jump": null,
+      "link": "https://openvla.github.io/ https://arxiv.org/abs/2406.09246",
+      "source": "epoch:notable_ai_models",
+      "notes": "Large policies pretrained on a combination of Internet-scale vision-language data and diverse robot demonstrations have the potential to change how we teach robots new skills: rather than training new behaviors from scratch, we can fine-tune such vision-language-action (VLA) models to obtain robust,",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2024-06-20",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "Claude 3.5 Sonnet (Jun 2024)",
+      "org": "Anthropic",
+      "metric": "ECI 130.0",
+      "jump": 1.009,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The first version of the top model in the Claude 3.5 series, a previous flagship model series from Anthropic.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2024-06-25",
+      "year": 2024,
+      "lane": "capability",
+      "title": "ESM3 (98B)",
+      "org": "EvolutionaryScale,University of California (UC) Berkeley",
+      "metric": "1.1e24 training compute",
+      "jump": null,
+      "link": "https://www.evolutionaryscale.ai/blog/esm3-release",
+      "source": "epoch:notable_ai_models",
+      "notes": "Largest (in compute) biology and protein model to date, was able to discover novel green fluorescent proteins",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2024-08-06",
+      "year": 2024,
+      "lane": "capability",
+      "title": "LLaVA-OV-72B",
+      "org": "ByteDance,Nanyang Technological University,Chinese University of Hong Kong (CUHK),Hong Kong University of Science and Technology (HKUST)",
+      "metric": "2,428 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2408.03326",
+      "source": "epoch:notable_ai_models",
+      "notes": "We present LLaVA-OneVision, a family of open large multimodal models (LMMs) developed by consolidating our insights into data, models, and visual representations in the LLaVA-NeXT blog series. Our experimental results demonstrate that LLaVA-OneVision is the first single model that can simultaneously",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2024-08-28",
+      "year": 2024,
+      "lane": "compute",
+      "title": "CoreWeave H200s",
+      "org": "CoreWeave",
+      "metric": "42,000 H100-equivalents, 60 MW",
+      "jump": 1.7,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2024-09-02",
+      "year": 2024,
+      "lane": "compute",
+      "title": "xAI Colossus Memphis Phase 1",
+      "org": "xAI",
+      "metric": "100,000 H100-equivalents, 150 MW",
+      "jump": 2.4,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2024-09-05",
+      "year": 2024,
+      "lane": "capability",
+      "title": "AlphaProteo",
+      "org": "Google DeepMind",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/AlphaProteo2024.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "Economic impacts from development of commercially and socially valuable protein designs and materials",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2024-09-12",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "o1-preview",
+      "org": "OpenAI",
+      "metric": "ECI 135.8",
+      "jump": 1.045,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The September 2024 preview version of OpenAI\u2019s first reasoning model, o1.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2024-09-12",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "o1-mini (high)",
+      "org": "OpenAI",
+      "metric": "ECI 136.6",
+      "jump": 1.006,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "A smaller version of OpenAI\u2019s first reasoning model, o1, evaluated with high reasoning effort.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2024-09-24",
+      "year": 2024,
+      "lane": "compute",
+      "title": "Intel Habana Gaudi3",
+      "org": "Intel",
+      "metric": "1.7e15 FLOP/s (FP16)",
+      "jump": 1.3,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "Intel says that the Gaudi3's BF16 FLOPS will be 4x that of the Gaudi2. We were not able to find the die area for this product. More useful source is this whitepaper: https://www.intel.com/content/www/us/en/content-details/817486/intel-gaudi-3-ai-accelerator-white-paper.html",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2024-11-15",
+      "year": 2024,
+      "lane": "compute",
+      "title": "NVIDIA B200",
+      "org": "NVIDIA",
+      "metric": "2.2e15 FLOP/s (FP16)",
+      "jump": 1.3,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "Listed performance figures are without sparsity.",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2024-12-17",
+      "year": 2024,
+      "lane": "benchmark",
+      "title": "o1 (high)",
+      "org": "OpenAI",
+      "metric": "ECI 142.7",
+      "jump": 1.045,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "OpenAI's first reasoning model, evaluated with at the high reasoning effort level.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-01-22",
+      "year": 2025,
+      "lane": "capability",
+      "title": "Kimi k1.5",
+      "org": "Moonshot",
+      "metric": "913 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2501.12599v1",
+      "source": "epoch:notable_ai_models",
+      "notes": "Language model pretraining with next token prediction has proved effective for scaling compute but is limited to the amount of available training data. Scaling reinforcement learning (RL) unlocks a new axis for the continued improvement of artificial intelligence, with the promise that large languag",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2025-02-03",
+      "year": 2025,
+      "lane": "capability",
+      "title": "Eurus-2-7B-PRIME",
+      "org": "Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",
+      "metric": "333 citations",
+      "jump": null,
+      "link": "https://arxiv.org/abs/2502.01456",
+      "source": "epoch:notable_ai_models",
+      "notes": "Dense process rewards have proven a more effective alternative to the sparse outcome-level rewards in the inference-time scaling of large language models (LLMs), particularly in tasks requiring complex multi-step reasoning. While dense rewards also offer an appealing choice for the reinforcement lea",
+      "tags": [
+        "most-cited"
+      ]
+    },
+    {
+      "date": "2025-02-15",
+      "year": 2025,
+      "lane": "compute",
+      "title": "NVIDIA GB200",
+      "org": "NVIDIA",
+      "metric": "2.5e15 FLOP/s (FP16)",
+      "jump": 1.1,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "GBB00 is only available in systems containing two or more GPUs. Performance figures are *per GPU*, not per GB200 superchip (which contains 2 GPUs).",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2025-02-17",
+      "year": 2025,
+      "lane": "capability",
+      "title": "Grok 3",
+      "org": "xAI",
+      "metric": "3.5e26 training compute",
+      "jump": 7.0,
+      "link": "https://x.ai/blog/grok-3",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2025-02-18",
+      "year": 2025,
+      "lane": "compute",
+      "title": "xAI Colossus Memphis Phase 2",
+      "org": "xAI",
+      "metric": "200,000 H100-equivalents, 280 MW",
+      "jump": 2.0,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "GPU types is from a tweet. Unclear exactly when it was first operational. It was confirmed to be operational Feb 17, 2025, but some evidence suggests that it was operational by December 4th, 2024",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2025-02-27",
+      "year": 2025,
+      "lane": "capability",
+      "title": "GPT-4.5",
+      "org": "OpenAI",
+      "metric": "3.8e26 training compute",
+      "jump": 1.1,
+      "link": "https://openai.com/index/introducing-gpt-4-5/",
+      "source": "epoch:frontier_ai_models",
+      "notes": "Described by OpenAI as a \"new order of magnitude of compute\" https://openai.com/index/introducing-gpt-4-5/",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2025-03-25",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "Gemini 2.5 Pro Exp (Mar 2025)",
+      "org": "Google DeepMind",
+      "metric": "ECI 144.9",
+      "jump": 1.015,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "A March 2025 preview version of Gemini 2.5 Pro.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-04-16",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "o4-mini (high)",
+      "org": "OpenAI",
+      "metric": "ECI 146.5",
+      "jump": 1.012,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "The latest smaller size o-series reasoning model from OpenAI, evaluated with high reasoning effort.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-04-16",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "o3 (medium)",
+      "org": "OpenAI",
+      "metric": "ECI 147.1",
+      "jump": 1.004,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "OpenAI's second generation o-series reasoning model, evaluated with medium reasoning effort.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-06-10",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "o3-pro",
+      "org": "OpenAI",
+      "metric": "ECI 147.9",
+      "jump": 1.006,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "An enhanced version of OpenAI's previous flagship reasoning model o3, evaluated with high reasoning effort.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-06-12",
+      "year": 2025,
+      "lane": "compute",
+      "title": "AMD Instinct MI355X",
+      "org": "AMD",
+      "metric": "2.5e15 FLOP/s (FP16)",
+      "jump": 1.0,
+      "link": "",
+      "source": "epoch:ml_hardware",
+      "notes": "release announcement (source for release date): https://www.tomshardware.com/pc-components/gpus/amd-announces-mi350x-and-mi355x-ai-gpus-claims-up-to-4x-generational-gain-up-to-35x-faster-inference-performance",
+      "tags": [
+        "hardware-record"
+      ]
+    },
+    {
+      "date": "2025-06-30",
+      "year": 2025,
+      "lane": "institution",
+      "title": "xAI \u2014 Primary,Debt",
+      "org": "xAI",
+      "metric": "$5.0B raised at $150B",
+      "jump": null,
+      "link": "https://www.cnbc.com/2025/07/01/elon-musk-xai-raises-10-billion-in-debt-and-equity.html",
+      "source": "epoch:ai_companies_funding_rounds",
+      "notes": "\"XAI, the artificial intelligence startup run by Elon Musk, has raised a combined $10 billion in debt and equity, Morgan Stanley said. Half of that sum was clinched through secured notes and term loans, while a separate $5 billion was secured through strategic equity investment, the bank said Monda",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2025-07-09",
+      "year": 2025,
+      "lane": "capability",
+      "title": "Grok 4",
+      "org": "xAI",
+      "metric": "5.0e26 training compute",
+      "jump": 1.3,
+      "link": "https://x.ai/news/grok-4",
+      "source": "epoch:frontier_ai_models",
+      "notes": "",
+      "tags": [
+        "compute-record"
+      ]
+    },
+    {
+      "date": "2025-07-22",
+      "year": 2025,
+      "lane": "compute",
+      "title": "xAI Colossus Memphis Phase 3",
+      "org": "xAI",
+      "metric": "275,795 H100-equivalents, 352 MW",
+      "jump": 1.4,
+      "link": "",
+      "source": "epoch:gpu_clusters",
+      "notes": "we know from earlier that it has 150k H100s and 50k H200s, which makes the total 150k H100s 50k H200s 30k GB200s",
+      "tags": [
+        "cluster-record"
+      ]
+    },
+    {
+      "date": "2025-08-07",
+      "year": 2025,
+      "lane": "capability",
+      "title": "GPT-5",
+      "org": "OpenAI",
+      "metric": "6.6e25 training compute",
+      "jump": null,
+      "link": "https://cdn.openai.com/gpt-5-system-card.pdf https://openai.com/index/introducing-gpt-5/",
+      "source": "epoch:notable_ai_models",
+      "notes": "Flagship OpenAI model starting August 2025, with presumably hundreds of millions of active users",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2025-08-07",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "GPT-5 (high)",
+      "org": "OpenAI",
+      "metric": "ECI 150.0",
+      "jump": 1.014,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "OpenAI's latest flagship frontier model, benchmarked using high reasoning effort.",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-09-09",
+      "year": 2025,
+      "lane": "institution",
+      "title": "Mistral AI \u2014 Primary",
+      "org": "Mistral AI",
+      "metric": "$2.0B raised at $14B",
+      "jump": null,
+      "link": "https://mistral.ai/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai",
+      "source": "epoch:ai_companies_funding_rounds",
+      "notes": "\"We are announcing a Series C funding round of 1.7B\u20ac at a 11.7B\u20ac post-money valuation. This investment fuels our scientific research to keep pushing the frontier of AI to tackle the most critical and sophisticated technological challenges faced by strategic industries.\" Using 1.17 EUR to USD (as of",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2025-10-07",
+      "year": 2025,
+      "lane": "capability",
+      "title": "GPT-5 Pro",
+      "org": "OpenAI",
+      "metric": "historically significant",
+      "jump": null,
+      "link": "https://cdn.openai.com/gpt-5-system-card.pdf",
+      "source": "epoch:notable_ai_models",
+      "notes": "",
+      "tags": [
+        "historical-significance"
+      ]
+    },
+    {
+      "date": "2025-10-07",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "GPT-5 Pro",
+      "org": "OpenAI",
+      "metric": "ECI 150.4",
+      "jump": 1.003,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-11-18",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "Gemini 3 Pro Preview",
+      "org": "Google DeepMind",
+      "metric": "ECI 153.3",
+      "jump": 1.019,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-12-11",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "GPT-5.2 (xhigh)",
+      "org": "OpenAI",
+      "metric": "ECI 153.7",
+      "jump": 1.003,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2025-12-11",
+      "year": 2025,
+      "lane": "benchmark",
+      "title": "GPT-5.2 Pro",
+      "org": "OpenAI",
+      "metric": "ECI 154.7",
+      "jump": 1.006,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "Claude Opus 4.6 (max)",
+      "org": "Anthropic",
+      "metric": "ECI 155.4",
+      "jump": 1.005,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-02-05",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "GPT-5.3 Codex (high)",
+      "org": "OpenAI",
+      "metric": "ECI 155.6",
+      "jump": 1.001,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "GPT-5.4 (xhigh)",
+      "org": "OpenAI",
+      "metric": "ECI 156.1",
+      "jump": 1.003,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-03-05",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "GPT-5.4 Pro (xhigh)",
+      "org": "OpenAI",
+      "metric": "ECI 157.9",
+      "jump": 1.012,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-04-23",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "GPT-5.5 (xhigh)",
+      "org": "OpenAI",
+      "metric": "ECI 158.5",
+      "jump": 1.003,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-04-23",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "GPT-5.5 Pro (xhigh)",
+      "org": "OpenAI",
+      "metric": "ECI 160.9",
+      "jump": 1.015,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    },
+    {
+      "date": "2026-06-16",
+      "year": 2026,
+      "lane": "institution",
+      "title": "DeepSeek \u2014 Primary",
+      "org": "DeepSeek",
+      "metric": "$7.5B raised at $50B",
+      "jump": null,
+      "link": "https://www.wsj.com/tech/ai/deepseek-becomes-chinas-most-valuable-ai-startup-after-over-7-4-billion-fundraise-78ef64c0",
+      "source": "epoch:ai_companies_funding_rounds",
+      "notes": "\"China\u2019s DeepSeek raised more than $7.4 billion in its first round of fundraising to support its costly development of artificial intelligence. Investors valued the company at more than $50 billion, people familiar with the matter said, making it the country\u2019s most valuable AI startup.\" Figures are",
+      "tags": [
+        "funding"
+      ]
+    },
+    {
+      "date": "2026-07-09",
+      "year": 2026,
+      "lane": "benchmark",
+      "title": "GPT-5.6 Sol (pro, max)",
+      "org": "OpenAI",
+      "metric": "ECI 161.7",
+      "jump": 1.005,
+      "link": "",
+      "source": "epoch:epoch_capabilities_index",
+      "notes": "",
+      "tags": [
+        "eci-record"
+      ]
+    }
+  ]
+}

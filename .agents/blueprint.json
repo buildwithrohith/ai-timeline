@@ -1,0 +1,10 @@
+{
+  "language": "typescript",
+  "kind": "app",
+  "packageManager": "pnpm",
+  "artifacts": {
+    "policy": "private",
+    "dir": ".agents/work"
+  },
+  "bindingDocs": []
+}
